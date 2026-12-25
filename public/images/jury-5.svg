@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="g5" cx="65%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#312C27"/>
+      <stop offset="55%" stop-color="#161515"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+    <linearGradient id="fig5" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#5B544D"/>
+      <stop offset="50%" stop-color="#272422"/>
+      <stop offset="100%" stop-color="#0E0E10"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g5)"/>
+  <path d="M118 800 C134 628 194 552 300 552 C406 552 466 628 482 800 Z" fill="url(#fig5)"/>
+  <path d="M262 460 L338 460 L334 562 L266 562 Z" fill="#292624"/>
+  <ellipse cx="300" cy="340" rx="85" ry="110" fill="url(#fig5)"/>
+  <path d="M204 360 C198 232 238 180 302 180 C368 180 404 232 396 365 C388 430 374 475 358 495 C370 420 374 348 368 286 C360 236 332 216 300 216 C268 216 238 238 232 288 C226 348 232 420 242 495 C224 472 208 425 204 360 Z" fill="#171514"/>
+  <path d="M306 180 C368 182 402 238 396 360" stroke="#C7B087" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+  <text x="36" y="766" fill="#C7B087" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="11" letter-spacing="4">PRELIMINARY · PARIS</text>
+</svg>

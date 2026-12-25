@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" fill="none">
+  <defs>
+    <radialGradient id="bgS" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#14232E"/>
+      <stop offset="50%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#060709"/>
+    </radialGradient>
+    <linearGradient id="goldS" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7E6A8"/>
+      <stop offset="50%" stop-color="#C4AA7E"/>
+      <stop offset="100%" stop-color="#7B5B13"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#bgS)"/>
+  <rect x="56" y="56" width="688" height="1088" stroke="url(#goldS)" stroke-opacity="0.32" stroke-width="1.2"/>
+  <path d="M120 620 L400 220 L680 620 Z" stroke="url(#goldS)" stroke-width="1.8" fill="rgba(212,175,55,0.05)"/>
+  <path d="M190 620 L400 320 L610 620 Z" stroke="#DEC9A4" stroke-opacity="0.45" stroke-width="1.2" fill="none"/>
+  <path d="M260 620 L400 420 L540 620 Z" stroke="#DEC9A4" stroke-opacity="0.3" stroke-width="1" fill="none"/>
+  <g stroke="url(#goldS)" stroke-opacity="0.24" stroke-width="1">
+    <line x1="100" y1="660" x2="700" y2="660"/>
+    <line x1="140" y1="700" x2="660" y2="700"/>
+    <line x1="180" y1="740" x2="620" y2="740"/>
+    <line x1="400" y1="620" x2="120" y2="820"/>
+    <line x1="400" y1="620" x2="260" y2="820"/>
+    <line x1="400" y1="620" x2="400" y2="820"/>
+    <line x1="400" y1="620" x2="540" y2="820"/>
+    <line x1="400" y1="620" x2="680" y2="820"/>
+  </g>
+  <circle cx="400" cy="485" r="36" stroke="url(#goldS)" stroke-width="2" fill="rgba(212,175,55,0.16)"/>
+  <text x="400" y="128" text-anchor="middle" fill="#DEC9A4" font-family="Georgia, serif" font-size="15" letter-spacing="7">SMART IMAGE UNIT · VISUAL PRIZE</text>
+  <text x="400" y="910" text-anchor="middle" fill="#F5F2EB" font-family="Georgia, serif" font-size="40" letter-spacing="8">STAGE ZERO</text>
+  <text x="400" y="955" text-anchor="middle" fill="#C4AA7E" font-family="monospace" font-size="16" letter-spacing="6">NEURAL HORIZON</text>
+  <text x="400" y="1086" text-anchor="middle" fill="#9A968C" font-family="monospace" font-size="13" letter-spacing="5">REAL-TIME LED VOLUME · UE 5.5</text>
+</svg>

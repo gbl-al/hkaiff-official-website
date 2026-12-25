@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="plateBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#19191B"/>
+      <stop offset="50%" stop-color="#111113"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#plateBg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Architectural 35mm Anamorphic Pre-Viz & Perspective Wireframe aligned to Art Deco Cinema Hall -->
+  <g stroke="#C7B087" stroke-opacity="0.28" stroke-width="1.2">
+    <!-- Proscenium Arch & Stage Box -->
+    <rect x="460" y="190" width="760" height="420"/>
+    <rect x="510" y="230" width="660" height="330" stroke-opacity="0.55" stroke-dasharray="8 6"/>
+    <!-- Perspective Ceiling & Balcony Beams -->
+    <line x1="0" y1="0" x2="510" y2="230"/>
+    <line x1="1600" y1="0" x2="1170" y2="230"/>
+    <line x1="0" y1="900" x2="510" y2="560"/>
+    <line x1="1600" y1="900" x2="1170" y2="560"/>
+    <path d="M 0 380 Q 240 420 460 520" stroke-width="1.5"/>
+    <path d="M 0 470 Q 250 515 460 610" stroke-width="1.2" stroke-opacity="0.35"/>
+    <path d="M 1600 380 Q 1360 420 1220 520" stroke-width="1.5"/>
+  </g>
+
+  <!-- Volumetric Projector Cone Wireframe from Upper Left Booth -->
+  <g stroke="#DEC9A4" stroke-opacity="0.65" stroke-width="1.4" stroke-dasharray="10 6">
+    <polygon points="160,175 1170,260 1170,540 160,210" fill="#C7B087" fill-opacity="0.05"/>
+    <line x1="160" y1="192" x2="840" y2="400"/>
+  </g>
+
+  <!-- Holographic Wave Depth-Map Wireframe Sketch -->
+  <g stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.4" fill="none">
+    <path d="M 560 460 C 660 320, 820 270, 960 355 C 1030 395, 1085 455, 1130 480"/>
+    <path d="M 545 495 C 660 360, 815 315, 955 395 C 1030 435, 1090 485, 1140 505" stroke-opacity="0.35"/>
+    <path d="M 530 530 C 665 405, 815 365, 950 435 C 1030 475, 1095 515, 1150 530" stroke-opacity="0.25"/>
+    <ellipse cx="840" cy="400" rx="190" ry="72" stroke="#C7B087" stroke-opacity="0.4" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- Seating Rows Architectural Contour -->
+  <g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1">
+    <path d="M 180 680 Q 800 620 1420 680"/>
+    <path d="M 120 735 Q 800 670 1480 735"/>
+    <path d="M 60 795 Q 800 725 1540 795"/>
+    <path d="M 0 860 Q 800 785 1600 860"/>
+  </g>
+
+  <!-- Silhouette Keyframe Marker (Projectionist in Aisle) -->
+  <g stroke="#DEC9A4" stroke-opacity="0.85" stroke-width="1.5">
+    <circle cx="818" cy="560" r="10"/>
+    <line x1="818" y1="570" x2="818" y2="625"/>
+    <line x1="802" y1="588" x2="834" y2="588"/>
+    <rect x="786" y="540" width="64" height="96" stroke-dasharray="4 4" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- 35mm Anamorphic Lens & Camera Telemetry HUD -->
+  <g stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1">
+    <path d="M 48 92 L 48 48 L 92 48"/>
+    <path d="M 1552 92 L 1552 48 L 1508 48"/>
+    <path d="M 48 808 L 48 852 L 92 852"/>
+    <path d="M 1552 808 L 1552 852 L 1508 852"/>
+    <line x1="800" y1="430" x2="800" y2="470"/>
+    <line x1="780" y1="450" x2="820" y2="450"/>
+  </g>
+
+  <text x="68" y="84" fill="#DEC9A4" font-family="Inter, monospace" font-size="14" letter-spacing="3">PRE-VIZ PLATE · 35MM ANAMORPHIC 2.39:1</text>
+  <text x="68" y="108" fill="#FFFFFF" fill-opacity="0.5" font-family="Inter, monospace" font-size="12" letter-spacing="2">LENS 40MM T2.0 · DEPTH + CONTROLNET WIREFRAME · SEED #40921</text>
+  <text x="68" y="832" fill="#FFFFFF" fill-opacity="0.55" font-family="Inter, monospace" font-size="12" letter-spacing="2">TC 00:42:18:09 · SCENE 14 · KOWLOON CINEMA HALL</text>
+</svg>

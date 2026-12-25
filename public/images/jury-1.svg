@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="62%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#302D28"/>
+      <stop offset="55%" stop-color="#171615"/>
+      <stop offset="100%" stop-color="#0B0B0C"/>
+    </radialGradient>
+    <linearGradient id="rim1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFC8A2" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#6A5A41" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="fig1" x1="0.3" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#5A554E"/>
+      <stop offset="45%" stop-color="#272523"/>
+      <stop offset="100%" stop-color="#0F0F10"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g1)"/>
+  <circle cx="370" cy="240" r="190" fill="#C7B087" fill-opacity="0.06"/>
+  <!-- Fine-art chiaroscuro female portrait silhouette (Prof. Elena Vance) -->
+  <path d="M115 800 C130 625 190 548 300 548 C410 548 470 625 485 800 Z" fill="url(#fig1)"/>
+  <path d="M258 460 L342 460 L336 565 L264 565 Z" fill="#2A2825"/>
+  <ellipse cx="300" cy="340" rx="88" ry="112" fill="url(#fig1)"/>
+  <!-- Sculpted hair & champagne rim highlight -->
+  <path d="M206 335 C202 225 245 182 315 182 C382 182 406 235 398 345 C392 415 375 452 364 475 C374 415 380 355 372 292 C365 242 332 218 295 224 C252 230 226 270 226 330 C226 385 236 435 244 470 C222 442 208 395 206 335 Z" fill="#181716"/>
+  <path d="M315 182 C378 184 405 240 398 342" stroke="url(#rim1)" stroke-width="2.2" fill="none"/>
+  <path d="M352 556 C418 574 462 642 480 785" stroke="url(#rim1)" stroke-width="1.6" fill="none"/>
+  <!-- Minimal gallery collar line -->
+  <path d="M238 560 L300 635 L362 560" stroke="#C7B087" stroke-opacity="0.35" stroke-width="1.2" fill="none"/>
+  <text x="36" y="766" fill="#C7B087" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="11" letter-spacing="4">CO-CHAIR · FINAL JURY</text>
+</svg>

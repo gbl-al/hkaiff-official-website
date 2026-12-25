@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="g3" cx="55%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#282B30"/>
+      <stop offset="55%" stop-color="#141517"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="fig3" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4F5258"/>
+      <stop offset="50%" stop-color="#222327"/>
+      <stop offset="100%" stop-color="#0D0E10"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g3)"/>
+  <path d="M105 800 C122 622 188 544 300 544 C412 544 478 622 495 800 Z" fill="url(#fig3)"/>
+  <path d="M260 456 L340 456 L336 558 L264 558 Z" fill="#232428"/>
+  <ellipse cx="300" cy="336" rx="88" ry="112" fill="url(#fig3)"/>
+  <path d="M210 318 C210 218 250 184 304 184 C362 184 394 226 390 322 C376 266 346 238 298 242 C252 246 226 276 210 318 Z" fill="#141518"/>
+  <path d="M308 184 C366 188 394 236 390 320" stroke="#C7B087" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+  <path d="M254 548 C270 595 330 595 346 548" stroke="#C7B087" stroke-opacity="0.35" stroke-width="1.2" fill="none"/>
+  <text x="36" y="766" fill="#C7B087" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="11" letter-spacing="4">FINAL JURY · TOKYO</text>
+</svg>

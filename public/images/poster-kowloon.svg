@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" fill="none">
+  <defs>
+    <radialGradient id="bgK" cx="25%" cy="22%" r="85%">
+      <stop offset="0%" stop-color="#33250C"/>
+      <stop offset="45%" stop-color="#0E1318"/>
+      <stop offset="100%" stop-color="#060709"/>
+    </radialGradient>
+    <linearGradient id="goldK" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF0C7"/>
+      <stop offset="50%" stop-color="#C4AA7E"/>
+      <stop offset="100%" stop-color="#8A6514"/>
+    </linearGradient>
+    <linearGradient id="projBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DEC9A4" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#C4AA7E" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0E1318" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#bgK)"/>
+  <rect x="56" y="56" width="688" height="1088" stroke="url(#goldK)" stroke-opacity="0.32" stroke-width="1.2"/>
+  <polygon points="150,220 744,540 744,960 150,260" fill="url(#projBeam)"/>
+  <circle cx="155" cy="240" r="48" stroke="url(#goldK)" stroke-width="2" fill="rgba(212,175,55,0.12)"/>
+  <circle cx="155" cy="240" r="24" stroke="#FAF0C7" stroke-width="1.2"/>
+  <circle cx="155" cy="240" r="7" fill="#FAF0C7"/>
+  <g stroke="url(#goldK)" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <path d="M120 720 Q280 610 430 700 T700 660"/>
+    <path d="M120 760 Q300 650 450 740 T700 700" stroke-opacity="0.35"/>
+    <path d="M120 800 Q310 695 470 780 T700 740" stroke-opacity="0.25"/>
+  </g>
+  <g stroke="#C4AA7E" stroke-opacity="0.22" stroke-width="1">
+    <rect x="120" y="340" width="560" height="460"/>
+    <line x1="120" y1="410" x2="680" y2="410"/>
+    <line x1="120" y1="730" x2="680" y2="730"/>
+  </g>
+  <g fill="#C4AA7E" fill-opacity="0.28">
+    <rect x="135" y="355" width="22" height="36" rx="3"/>
+    <rect x="195" y="355" width="22" height="36" rx="3"/>
+    <rect x="255" y="355" width="22" height="36" rx="3"/>
+    <rect x="315" y="355" width="22" height="36" rx="3"/>
+    <rect x="375" y="355" width="22" height="36" rx="3"/>
+    <rect x="435" y="355" width="22" height="36" rx="3"/>
+    <rect x="495" y="355" width="22" height="36" rx="3"/>
+    <rect x="555" y="355" width="22" height="36" rx="3"/>
+    <rect x="615" y="355" width="22" height="36" rx="3"/>
+  </g>
+  <text x="400" y="128" text-anchor="middle" fill="#DEC9A4" font-family="Georgia, serif" font-size="15" letter-spacing="7">GOLDGEN GRAND PRIX 2026</text>
+  <text x="400" y="905" text-anchor="middle" fill="#F5F2EB" font-family="Georgia, serif" font-size="34" letter-spacing="5">THE LAST PROJECTIONIST</text>
+  <text x="400" y="952" text-anchor="middle" fill="#C4AA7E" font-family="Georgia, serif" font-size="22" letter-spacing="8">OF KOWLOON</text>
+  <text x="400" y="1086" text-anchor="middle" fill="#9A968C" font-family="monospace" font-size="13" letter-spacing="5">35MM HYBRID · NEURAL LIGHTING</text>
+</svg>
