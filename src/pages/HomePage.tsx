@@ -9,6 +9,7 @@ import {
   FilmItem,
 } from '../data/festivalData';
 import { CountdownTimer, FilmDetailModal, SubmissionForm, RegistrationForm } from '../components/SharedUI';
+import { asset } from '../utils/assets';
 import {
   Reveal,
   SlideDrawer,
@@ -22,14 +23,14 @@ const ART_HERO_SLIDES = [
     eyebrow: L('2027.05.20 – 05.27 · 香港西九文化区', '2027.05.20 – 05.27 · 香港西九文化區', 'MAY 20–27, 2027 · WEST KOWLOON, HONG KONG'),
     title: L('光影无界', '光影無界', 'Cinema Beyond Boundaries'),
     subtitle: L('第二届香港国际 AI 电影节 · 全球征片现已启幕', '第二屆香港國際 AI 電影節 · 全球徵片現已啟幕', 'The 2nd Hong Kong International AI Film Festival — Call for Entries Open'),
-    image: '/images/gala-venue.jpg',
+    image: asset('/images/gala-venue.jpg'),
   },
   {
     id: 'art-02',
     eyebrow: L('主竞赛单元 · 金帧奖 GOLDGEN AWARD', '主競賽單元 · 金幀獎 GOLDGEN AWARD', 'MAIN COMPETITION · GOLDGEN AWARD'),
     title: L('以作者之眼，凝视算法银幕', '以作者之眼，凝視算法銀幕', 'Through the Auteur’s Lens'),
     subtitle: L('当人类电影美学与生成式视觉在维多利亚港交汇', '當人類電影美學與生成式視覺在維多利亞港交匯', 'Where human cinematic authorship converges with generative vision'),
-    image: '/images/still-projectionist.jpg',
+    image: asset('/images/still-projectionist.jpg'),
   },
 ];
 
@@ -105,7 +106,7 @@ export const HomePage: React.FC = () => {
               onError={() => setHeroVideoReady(false)}
               className="absolute inset-0 w-full h-full object-cover opacity-85"
             >
-              <source src="/videos/hero.mp4" type="video/mp4" />
+              <source src={asset('/videos/hero.mp4')} type="video/mp4" />
             </video>
           )}
         </div>
@@ -222,7 +223,7 @@ export const HomePage: React.FC = () => {
               className="group relative aspect-[16/10] bg-[#0A0A0C] overflow-hidden cursor-pointer"
             >
               <img
-                src="/images/still-projectionist.jpg"
+                src={asset('/images/still-projectionist.jpg')}
                 alt="The Last Projectionist of Kowloon"
                 className="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.04]"
               />

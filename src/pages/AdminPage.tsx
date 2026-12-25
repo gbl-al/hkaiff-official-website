@@ -117,6 +117,18 @@ export const AdminPage: React.FC = () => {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ role, password, name }),
       });
+      const ct = res.headers.get('content-type') || '';
+      if (!ct.includes('application/json')) {
+        // Static preview fallback (GitHub Pages)
+        if ((role === 'admin' && password === 'HKAIFF2027') || (role === 'jury' && password === 'JURY2027')) {
+          const nextSession: AuthSession = { token: 'static-preview', user: { role, name } };
+          setSession(nextSession);
+          sessionStorage.setItem('hkaiff_auth', JSON.stringify(nextSession));
+          if (role === 'jury') setTab('submissions');
+          return;
+        }
+        throw new Error('Invalid credentials');
+      }
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Authentication failed');
       const nextSession: AuthSession = { token: data.token, user: data.user };
@@ -140,11 +152,46 @@ export const AdminPage: React.FC = () => {
     if (!session) return;
     setLoading(true);
     try {
-      const [ov, subs, regs] = await Promise.all([
-        fetch('/api/overview').then((r) => r.json()),
-        fetch('/api/submissions').then((r) => r.json()),
-        fetch('/api/registrations').then((r) => r.json()),
+      const [ovRes, subsRes, regsRes] = await Promise.all([
+        fetch('/api/overview'),
+        fetch('/api/submissions'),
+        fetch('/api/registrations'),
       ]);
+      const isJson = (ovRes.headers.get('content-type') || '').includes('application/json');
+      if (!isJson) {
+        setOverview({
+          analytics: {
+            totalVisits: 148620,
+            submissionCountries: 64,
+            whitepaperDownloads: 18420,
+            mediaKitDownloads: 5390,
+            liveSubmissions: 3,
+            liveRegistrations: 4,
+            totalFilmViews: 216410,
+            regionBreakdown: [
+              { region: 'Hong Kong SAR', regionZh: '中国香港', percentage: 28, visits: 41614 },
+              { region: 'Chinese Mainland', regionZh: '中国内地', percentage: 31, visits: 46072 },
+              { region: 'North America', regionZh: '北美地区', percentage: 16, visits: 23779 },
+              { region: 'Europe', regionZh: '欧洲地区', percentage: 13, visits: 19321 },
+              { region: 'East & SE Asia', regionZh: '日韩及东南亚', percentage: 9, visits: 13376 },
+              { region: 'Other Regions', regionZh: '其他国家与地区', percentage: 3, visits: 4458 },
+            ],
+          },
+          archives: [
+            { year: 2026, editionLabel: '1st Edition', themeZh: '光影奇点 · 人机共创纪元', themeEn: 'Singularity of Light', dates: '2026.05.18 – 2026.05.24', submissionsCount: 1420, countriesCount: 52, selectedFilms: 48, status: 'archived' },
+            { year: 2027, editionLabel: '2nd Edition', themeZh: '智影无界 · 全球新浪潮', themeEn: 'Boundless Intelligence', dates: '2027.05.20 – 2027.05.27', submissionsCount: 2180, countriesCount: 64, selectedFilms: 60, status: 'active' },
+          ],
+        });
+        setSubmissions([
+          { id: 'SUB-2027-001', unit: 'goldgen', edition: 2027, title: 'The Neon Cartographer / 霓虹制图师', director: 'Lin Chen-Yu (林晨宇)', email: 'chenyu.lin@neuralcinema.hk', country: 'Hong Kong SAR', category: 'Experimental Short', runtime: '18 min', aiRatio: 82, aiTools: 'Sora 2, ComfyUI', synopsis: '', attachments: [], status: 'finalist', createdAt: '2026-12-10T09:15:00Z', scores: [{ juror: 'Prof. Elena Vance', score: 94, comment: 'Extraordinary poetic restraint.' }] },
+          { id: 'SUB-2027-002', unit: 'smart-image', edition: 2027, title: 'Echoes of Silicon Silk / 硅丝回响', director: 'Aoi Takahashi (高桥葵)', email: 'aoi@kinetiklab.jp', country: 'Japan', category: 'Animation', runtime: '14 min', aiRatio: 90, aiTools: 'Kling 3.0, Blender', synopsis: '', attachments: [], status: 'preliminary', createdAt: '2026-12-16T14:30:00Z', scores: [{ juror: 'Dr. Marcus Chen', score: 89, comment: 'Impressive temporal coherence.' }] },
+        ]);
+        setRegistrations([
+          { id: 'REG-2027-101', type: 'press', name: 'Sophia Wong', organization: 'Variety Asia', email: 's.wong@varietyasia.example', phone: '+852 6123 4401', details: 'Accreditation for Opening Gala & Summit.', status: 'approved', createdAt: '2026-12-12T11:20:00Z' },
+        ]);
+        return;
+      }
+      const [ov, subs, regs] = await Promise.all([ovRes.json(), subsRes.json(), regsRes.json()]);
       setOverview(ov);
       setSubmissions(Array.isArray(subs) ? subs : []);
       setRegistrations(Array.isArray(regs) ? regs : []);

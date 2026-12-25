@@ -15,6 +15,7 @@ import { useLang, L, Lang, LocalizedText } from '../i18n/LanguageContext';
 import { useTheme } from '../i18n/ThemeContext';
 import { SlideDrawer } from './MotionUI';
 import { SubmissionForm } from './SharedUI';
+import { asset } from '../utils/assets';
 
 export const BrandEmblem: React.FC<{ className?: string }> = ({ className = 'w-7 h-7' }) => (
   <svg viewBox="0 0 48 48" fill="none" className={className} aria-hidden="true">
@@ -289,7 +290,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           <button type="button" onClick={() => setLingyaOpen(true)} className="flex-1 py-2 btn-luxury-outline cursor-pointer">
             {t(L('灵芽观影', '靈芽觀影', 'Watch'))}
           </button>
-          <a href="/api/download/media-kit" className="flex-1 text-center py-2 btn-luxury-outline">
+          <a href={asset('/downloads/HKAIFF-2027-Official-Media-Kit.txt')} download className="flex-1 text-center py-2 btn-luxury-outline">
             {t(L('媒体包', '媒體包', 'Press Kit'))}
           </a>
         </div>

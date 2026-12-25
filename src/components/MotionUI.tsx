@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { X, ArrowUpRight, Download, MoveHorizontal } from 'lucide-react';
 import { useLang, L, LocalizedText } from '../i18n/LanguageContext';
+import { asset } from '../utils/assets';
 
 /* 1. Scroll-Triggered Museum Reveal (Fade-Up or Cinema Curtain) */
 export const Reveal: React.FC<{
@@ -203,7 +204,8 @@ export const InteractiveWhitepaperBook: React.FC = () => {
 
         <div className="flex flex-wrap items-center gap-6">
           <a
-            href="/api/download/whitepaper"
+            href={asset('/downloads/HKAIFF-AI-Film-Whitepaper-2027.md')}
+            download
             className="inline-flex items-center gap-2.5 px-7 py-3.5 btn-luxury-primary text-xs tracking-[0.14em] uppercase"
           >
             <Download className="w-3.5 h-3.5" />
@@ -435,7 +437,7 @@ export const BeforeAfterCinemaSlider: React.FC = () => {
       >
         {/* Right / Full Layer: Final AI Neural Render */}
         <img
-          src="/images/still-projectionist.jpg"
+          src={asset('/images/still-projectionist.jpg')}
           alt="Final Neural Render"
           draggable={false}
           className="absolute inset-0 w-full h-full object-cover"
@@ -447,7 +449,7 @@ export const BeforeAfterCinemaSlider: React.FC = () => {
           className="absolute inset-0"
         >
           <img
-            src="/images/still-projectionist-plate.svg"
+            src={asset('/images/still-projectionist-plate.svg')}
             alt="35mm Anamorphic Pre-Viz Plate"
             draggable={false}
             className="w-full h-full object-cover"

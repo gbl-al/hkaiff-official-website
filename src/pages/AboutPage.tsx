@@ -5,6 +5,34 @@ import { useLang, L } from '../i18n/LanguageContext';
 import { JURY_MEMBERS, ORG_STRUCTURE } from '../data/festivalData';
 import { SectionHeading } from '../components/SharedUI';
 import { InteractiveWhitepaperBook, Reveal } from '../components/MotionUI';
+import { asset } from '../utils/assets';
+
+const DEFAULT_EDITIONS: ArchiveEdition[] = [
+  {
+    year: 2026,
+    editionLabel: '1st Edition · Inaugural',
+    themeZh: '光影奇点 · 人机共创纪元',
+    themeHk: '光影奇點 · 人機共創紀元',
+    themeEn: 'Singularity of Light · The Era of Human-AI Cinema',
+    dates: '2026.05.18 – 2026.05.24',
+    venue: 'West Kowloon Cultural District, Hong Kong',
+    submissionsCount: 1420,
+    countriesCount: 52,
+    selectedFilms: 48,
+  },
+  {
+    year: 2027,
+    editionLabel: '2nd Edition · Upcoming',
+    themeZh: '智影无界 · 全球新浪潮',
+    themeHk: '智影無界 · 全球新浪潮',
+    themeEn: 'Boundless Intelligence · Global New Wave',
+    dates: '2027.05.20 – 2027.05.27',
+    venue: 'West Kowloon Cultural District & HKCEC',
+    submissionsCount: 2180,
+    countriesCount: 64,
+    selectedFilms: 60,
+  },
+];
 
 interface ArchiveEdition {
   year: number;
@@ -28,7 +56,7 @@ export const AboutPage: React.FC = () => {
   const paramTab = searchParams.get('tab') as AboutTab | null;
   const [tab, setTab] = useState<AboutTab>(paramTab && VALID_TABS.includes(paramTab) ? paramTab : 'intro');
   const [juryFilter, setJuryFilter] = useState<'all' | 'final' | 'preliminary' | 'hackathon'>('all');
-  const [editions, setEditions] = useState<ArchiveEdition[]>([]);
+  const [editions, setEditions] = useState<ArchiveEdition[]>(DEFAULT_EDITIONS);
   const [activeYear, setActiveYear] = useState<number>(2026);
 
   useEffect(() => {
@@ -115,7 +143,7 @@ export const AboutPage: React.FC = () => {
             </Reveal>
 
             <Reveal variant="curtain" delayMs={100} className="lg:col-span-6 aspect-[16/10] bg-[#0A0A0C] overflow-hidden">
-              <img src="/images/gala-venue.jpg" alt="HKAIFF Hong Kong" className="w-full h-full object-cover" />
+              <img src={asset('/images/gala-venue.jpg')} alt="HKAIFF Hong Kong" className="w-full h-full object-cover" />
             </Reveal>
           </div>
 

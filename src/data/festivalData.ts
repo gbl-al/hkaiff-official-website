@@ -1,4 +1,5 @@
 import { L, LocalizedText } from '../i18n/LanguageContext';
+import { asset } from '../utils/assets';
 
 export interface HeroSlide {
   id: string;
@@ -23,7 +24,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ),
     ctaPrimary: { label: L('立即征片报名', '立即徵片報名', 'Submit Your Film'), to: '/program?tab=goldgen' },
     ctaSecondary: { label: L('探索 2026–2027 档案库', '探索 2026–2027 檔案庫', 'Explore Film Archive'), to: '/archive' },
-    image: '/images/gala-venue.jpg',
+    image: asset('/images/gala-venue.jpg'),
     showCountdown: true,
   },
   {
@@ -37,7 +38,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ),
     ctaPrimary: { label: L('进入征片系统', '進入徵片系統', 'Open Submission Portal'), to: '/program?tab=goldgen' },
     ctaSecondary: { label: L('查看征片章程', '查看徵片章程', 'Submission Rules'), to: '/program?tab=smart-image' },
-    image: '/images/still-projectionist.jpg',
+    image: asset('/images/still-projectionist.jpg'),
     showCountdown: true,
   },
   {
@@ -51,7 +52,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ),
     ctaPrimary: { label: L('全文免费下载', '全文免費下載', 'Download Whitepaper'), to: '/about?section=whitepaper' },
     ctaSecondary: { label: L('专家圆桌实录', '專家圓桌實錄', 'Expert Roundtables'), to: '/about?section=whitepaper' },
-    image: '/images/gala-venue.jpg',
+    image: asset('/images/gala-venue.jpg'),
   },
   {
     id: 'kv-masterclass',
@@ -64,7 +65,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ),
     ctaPrimary: { label: L('预约线下席位', '預約線下席位', 'Reserve Summit Seat'), to: '/program?tab=summit' },
     ctaSecondary: { label: L('进入 AI 技术展厅', '進入 AI 技術展廳', 'Explore AI Lab'), to: '/ai-lab' },
-    image: '/images/still-projectionist.jpg',
+    image: asset('/images/still-projectionist.jpg'),
   },
 ];
 
@@ -109,8 +110,8 @@ export const FILMS_CATALOG: FilmItem[] = [
     runtime: '84 min',
     aiRatio: 76,
     aiTags: ['Neural Lighting', '35mm Hybrid', 'AI Scoring'],
-    poster: '/images/poster-kowloon.svg',
-    still: '/images/still-projectionist.jpg',
+    poster: asset('/images/poster-kowloon.svg'),
+    still: asset('/images/still-projectionist.jpg'),
     synopsis: L(
       '在 2042 年即将拆除的九龙老戏院，一位年迈的胶片放映师借助记忆神经网络，将半个世纪的香江银幕残片重映成一片发光的海洋。',
       '在 2042 年即將拆除的九龍老戲院，一位年邁的膠片放映師借助記憶神經網絡，將半個世紀的香江銀幕殘片重映成一片發光的海洋。',
@@ -141,8 +142,8 @@ export const FILMS_CATALOG: FilmItem[] = [
     runtime: '22 min',
     aiRatio: 92,
     aiTags: ['Generative Animation', 'Ink Diffusion', 'ControlNet'],
-    poster: '/images/poster-phoenix.svg',
-    still: '/images/gala-venue.jpg',
+    poster: asset('/images/poster-phoenix.svg'),
+    still: asset('/images/gala-venue.jpg'),
     synopsis: L(
       '一只由水墨与金箔折叠而成的数字凤凰，穿越暴雨倾盆的未来东亚街巷，寻找失落的手工画师灵魂。',
       '一隻由水墨與金箔摺疊而成的數字鳳凰，穿越暴雨傾盆的未來東亞街巷，尋找失落的手工畫師靈魂。',
@@ -173,8 +174,8 @@ export const FILMS_CATALOG: FilmItem[] = [
     runtime: '16 min',
     aiRatio: 88,
     aiTags: ['Gaussian Splatting', 'Latent Morphing', 'AI Voice'],
-    poster: '/images/poster-marble.svg',
-    still: '/images/gala-venue.jpg',
+    poster: asset('/images/poster-marble.svg'),
+    still: asset('/images/gala-venue.jpg'),
     synopsis: L(
       '通过 3D 高斯泼溅扫描卢浮宫古典雕塑与当代移民面孔，在算法的呼吸间完成跨越三百年的身份对话。',
       '通過 3D 高斯潑濺掃描羅浮宮古典雕塑與當代移民面孔，在算法的呼吸間完成跨越三百年的身份對話。',
@@ -205,8 +206,8 @@ export const FILMS_CATALOG: FilmItem[] = [
     runtime: '29 min',
     aiRatio: 64,
     aiTags: ['Virtual Production', 'LED Volume', 'Real-time GenAI'],
-    poster: '/images/poster-stagezero.svg',
-    still: '/images/still-projectionist.jpg',
+    poster: asset('/images/poster-stagezero.svg'),
+    still: asset('/images/still-projectionist.jpg'),
     synopsis: L(
       '全球首部在 LED 虚拟摄影棚中实时驱动生成式背景与光影交互完成的科幻惊悚短片，展示工业级人机协同范式。',
       '全球首部在 LED 虛擬攝影棚中實時驅動生成式背景與光影交互完成的科幻驚悚短片，展示工業級人機協同範式。',
@@ -237,8 +238,8 @@ export const FILMS_CATALOG: FilmItem[] = [
     runtime: '96 min',
     aiRatio: 71,
     aiTags: ['AI Storyboard', 'World Model', 'Neural VFX'],
-    poster: '/images/poster-phoenix.svg',
-    still: '/images/gala-venue.jpg',
+    poster: asset('/images/poster-phoenix.svg'),
+    still: asset('/images/gala-venue.jpg'),
     synopsis: L(
       '跨越 1978 与 2078 两个平行香港，一段由声波档案重构的家族记忆在维多利亚港的潮汐间缓缓浮现。',
       '跨越 1978 與 2078 兩個平行香港，一段由聲波檔案重構的家族記憶在維多利亞港的潮汐間緩緩浮現。',
@@ -268,8 +269,8 @@ export const FILMS_CATALOG: FilmItem[] = [
     runtime: '19 min',
     aiRatio: 95,
     aiTags: ['Diffusion Cinema', 'AI Scoring', 'Generative Botanical'],
-    poster: '/images/poster-marble.svg',
-    still: '/images/gala-venue.jpg',
+    poster: asset('/images/poster-marble.svg'),
+    still: asset('/images/gala-venue.jpg'),
     synopsis: L(
       '以文艺复兴植物图谱为训练集，用纯神经渲染生成一座随观众心跳频谱生长的动态数字花园。',
       '以文藝復興植物圖譜為訓練集，用純神經渲染生成一座隨觀眾心跳頻譜生長的動態數字花園。',
@@ -353,7 +354,7 @@ export const OFFICIAL_NEWS = [
       '香港國際 AI 電影節（HKAIFF）組委會今日正式宣佈，2027 第二屆電影節全球徵片系統全面上線。本屆賽事延續國際 A 類影展嚴苛藝術標準，下設主競賽「金幀獎（GoldGen Award）」與年度特別「智能影像單元（Smart Image Unit）」。入圍作品除亮相香港西九文化區大銀幕首映外，還將同步登陸戰略線上展映平台「騰訊靈芽」面向全球影迷展播。',
       'The HKAIFF Organizing Committee today officially opened submissions for the 2nd Edition (May 20–27, 2027). Featuring the flagship GoldGen Award and the Smart Image Unit, Official Selections will premiere in Hong Kong’s West Kowloon Cultural District and stream worldwide on partner platform Tencent Lingya.'
     ),
-    image: '/images/gala-venue.jpg',
+    image: asset('/images/gala-venue.jpg'),
   },
   {
     id: 'news-02',
@@ -366,7 +367,7 @@ export const OFFICIAL_NEWS = [
       '為貫徹人機協同的電影美學理念，2027 年金幀獎終審評委會特設雙聯合主席機制，分別由華語電影藝術大師與國際頂尖生成式視覺科學家出任，並聯合歐洲、北美及亞洲七國評委展開盲審與複審。',
       'Embodying human-AI cinematic synergy, the 2027 GoldGen Final Jury adopts a Dual-Chair format led by an internationally celebrated film auteur alongside a pioneering generative AI vision scientist, supported by jurors from seven nations.'
     ),
-    image: '/images/gala-venue.jpg',
+    image: asset('/images/gala-venue.jpg'),
   },
   {
     id: 'news-03',
@@ -379,7 +380,7 @@ export const OFFICIAL_NEWS = [
       '三方將共同建設「香港國際 AI 電影節線上永久展映廳」與「青年 AIGC 導演算力孵化基金」，2026 首屆及 2027 第二屆全部官方入圍及獲獎影片將在騰訊靈芽專區長期展映，同時面向香港科技大學等合作高校開放聯合課題招募。',
       'The alliance launches the permanent HKAIFF Online Pavilion on Tencent Lingya and the Youth AIGC Director Compute Fellowship, showcasing all 2026 and 2027 official selections while funding joint university research labs.'
     ),
-    image: '/images/still-projectionist.jpg',
+    image: asset('/images/still-projectionist.jpg'),
   },
   {
     id: 'news-04',
@@ -392,7 +393,7 @@ export const OFFICIAL_NEWS = [
       '2027 賽季黑客松全面升級為四城巡迴極限賽，每支戰隊由導演、AI 算法工程師與聲音設計師組成，在現場公佈命題後的 3 小時內完成從分鏡、生成、剪輯到成片放映的全流程挑戰。',
       'Upgraded to a four-city world tour, multidisciplinary teams of directors, AI engineers, and sound designers race against a 180-minute clock from secret prompt reveal to big-screen premiere.'
     ),
-    image: '/images/gala-venue.jpg',
+    image: asset('/images/gala-venue.jpg'),
   },
 ];
 
@@ -451,7 +452,7 @@ export const JURY_MEMBERS = [
   {
     group: 'final',
     groupLabel: L('终审评委', '終審評委', 'Final Competition Jury'),
-    portrait: '/images/jury-1.svg',
+    portrait: asset('/images/jury-1.svg'),
     name: L('埃琳娜·万斯教授', '埃琳娜·萬斯教授', 'Prof. Elena Vance'),
     role: L('终审联合主席 · 国际视觉计算科学家', '終審聯合主席 · 國際視覺計算科學家', 'Co-Chair · Generative Vision Scientist'),
     affiliation: L('前欧洲电影学院技术委员会主席 / 神经渲染权威', '前歐洲電影學院技術委員會主席 / 神經渲染權威', 'Former EFA Tech Chair · Neural Rendering Pioneer'),
@@ -459,7 +460,7 @@ export const JURY_MEMBERS = [
   {
     group: 'final',
     groupLabel: L('终审评委', '終審評委', 'Final Competition Jury'),
-    portrait: '/images/jury-2.svg',
+    portrait: asset('/images/jury-2.svg'),
     name: L('顾明朗', '顧明朗', 'Ming-Long Koo'),
     role: L('终审联合主席 · 国际获奖电影导演', '終審聯合主席 · 國際獲獎電影導演', 'Co-Chair · International Film Auteur'),
     affiliation: L('戛纳与威尼斯电影节多次入围导演 · 香港电影学会资深委员', '康城與威尼斯電影節多次入圍導演 · 香港電影學會資深委員', 'Cannes & Venice Honoree · Hong Kong Film Academy Fellow'),
@@ -467,7 +468,7 @@ export const JURY_MEMBERS = [
   {
     group: 'final',
     groupLabel: L('终审评委', '終審評委', 'Final Competition Jury'),
-    portrait: '/images/jury-3.svg',
+    portrait: asset('/images/jury-3.svg'),
     name: L('高桥诚', '高橋誠', 'Makoto Takahashi'),
     role: L('终审评委 · 动画艺术总监', '終審評委 · 動畫藝術總監', 'Final Juror · Animation Art Director'),
     affiliation: L('东京新媒体影像联盟理事长', '東京新媒體影像聯盟理事長', 'Director, Tokyo New Media Cinema Guild'),
@@ -475,7 +476,7 @@ export const JURY_MEMBERS = [
   {
     group: 'preliminary',
     groupLabel: L('初审评委', '初審評委', 'Preliminary Selection Jury'),
-    portrait: '/images/jury-4.svg',
+    portrait: asset('/images/jury-4.svg'),
     name: L('陈致远博士', '陳致遠博士', 'Dr. Marcus Chen'),
     role: L('初审委员会主任', '初審委員會主任', 'Head of Preliminary Selection'),
     affiliation: L('香港科技大学 AI 电影实验室首席研究员', '香港科技大學 AI 電影實驗室首席研究員', 'Principal Investigator, HKUST AI Film Lab'),
@@ -483,7 +484,7 @@ export const JURY_MEMBERS = [
   {
     group: 'preliminary',
     groupLabel: L('初审评委', '初審評委', 'Preliminary Selection Jury'),
-    portrait: '/images/jury-5.svg',
+    portrait: asset('/images/jury-5.svg'),
     name: L('苏菲·劳伦特', '蘇菲·勞倫特', 'Sophie Laurent'),
     role: L('初审评委 · 国际选片人', '初審評委 · 國際選片人', 'Preliminary Juror · International Programmer'),
     affiliation: L('欧洲独立电影节资深策展人', '歐洲獨立電影節資深策展人', 'Senior Curator, European Independent Film Circuit'),
@@ -491,7 +492,7 @@ export const JURY_MEMBERS = [
   {
     group: 'hackathon',
     groupLabel: L('黑客松评委', '黑客松評委', 'Hackathon Jury'),
-    portrait: '/images/jury-6.svg',
+    portrait: asset('/images/jury-6.svg'),
     name: L('周启明', '周啟明', 'Kevin Chow'),
     role: L('黑客松评审总顾问', '黑客松評審總顧問', 'Chief Hackathon Judge'),
     affiliation: L('全球 AIGC 开源社区核心维护者 / 虚拟制片架构师', '全球 AIGC 開源社區核心維護者 / 虛擬製片架構師', 'Open-Source AIGC Pipeline Architect'),

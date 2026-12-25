@@ -4,6 +4,7 @@ import { useLang, L } from '../i18n/LanguageContext';
 import { PARTNERS_TIERS } from '../data/festivalData';
 import { SectionHeading, RegistrationForm } from '../components/SharedUI';
 import { SlideDrawer } from '../components/MotionUI';
+import { asset } from '../utils/assets';
 
 const PartnerMonochromeMark: React.FC<{ index: number; inverse?: boolean }> = ({ index, inverse = false }) => {
   const stroke = inverse ? 'rgba(222,201,164,0.85)' : 'currentColor';
@@ -50,7 +51,7 @@ export const PartnersPage: React.FC = () => {
         title={L('合作伙伴', '合作夥伴', 'Partners & Patrons')}
         action={
           <div className="flex items-center gap-5">
-            <a href="/api/download/partner-deck" className="editorial-link text-xs text-ink-secondary hover:text-ink">
+            <a href={asset('/downloads/HKAIFF-2027-Partner-Prospectus.txt')} download className="editorial-link text-xs text-ink-secondary hover:text-ink">
               <Download className="w-3.5 h-3.5 text-champagne" />
               {t(L('合作手册', '合作手冊', 'Prospectus'))}
             </a>

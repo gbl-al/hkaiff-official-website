@@ -194,9 +194,15 @@ export const SubmissionForm: React.FC<{ defaultUnit?: 'goldgen' | 'smart-image' 
       files.forEach((f) => formData.append('attachments', f));
 
       const res = await fetch('/api/submissions', { method: 'POST', body: formData });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || 'Submission failed');
-      setResult({ id: data.id });
+      const ct = res.headers.get('content-type') || '';
+      if (!ct.includes('application/json')) {
+        // Static preview fallback (GitHub Pages)
+        setResult({ id: `SUB-2027-DEMO-${String(Math.floor(100 + Math.random() * 900))}` });
+      } else {
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || 'Submission failed');
+        setResult({ id: data.id });
+      }
       setTitle('');
       setDirector('');
       setEmail('');
@@ -363,9 +369,14 @@ export const RegistrationForm: React.FC<{
       if (file) fd.append('attachment', file);
 
       const res = await fetch('/api/registrations', { method: 'POST', body: fd });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || 'Submission failed');
-      setResult({ id: data.id });
+      const ct = res.headers.get('content-type') || '';
+      if (!ct.includes('application/json')) {
+        setResult({ id: `REG-2027-DEMO-${String(Math.floor(100 + Math.random() * 900))}` });
+      } else {
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || 'Submission failed');
+        setResult({ id: data.id });
+      }
       setName('');
       setOrganization('');
       setEmail('');

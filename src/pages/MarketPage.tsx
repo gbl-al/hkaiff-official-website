@@ -4,6 +4,7 @@ import { Download, ArrowUpRight } from 'lucide-react';
 import { useLang, L } from '../i18n/LanguageContext';
 import { SectionHeading, RegistrationForm } from '../components/SharedUI';
 import { SlideDrawer } from '../components/MotionUI';
+import { asset } from '../utils/assets';
 
 type MarketTab = 'booths' | 'vendors' | 'rights';
 const VALID_TABS: MarketTab[] = ['booths', 'vendors', 'rights'];
@@ -31,7 +32,7 @@ export const MarketPage: React.FC = () => {
         title={L('产业市场与创投', '產業市場與創投', 'Film Market & Venture')}
         action={
           <div className="flex items-center gap-4">
-            <a href="/api/download/partner-deck" className="editorial-link text-xs text-ink-secondary hover:text-ink">
+            <a href={asset('/downloads/HKAIFF-2027-Partner-Prospectus.txt')} download className="editorial-link text-xs text-ink-secondary hover:text-ink">
               <Download className="w-3.5 h-3.5 text-champagne" />
               {t(L('招商手册', '招商手冊', 'Prospectus'))}
             </a>

@@ -5,6 +5,7 @@ import { useLang, L } from '../i18n/LanguageContext';
 import { OFFICIAL_NEWS } from '../data/festivalData';
 import { SectionHeading, RegistrationForm } from '../components/SharedUI';
 import { SlideDrawer } from '../components/MotionUI';
+import { asset } from '../utils/assets';
 
 type PressTab = 'news' | 'assets' | 'videos';
 const VALID_TABS: PressTab[] = ['news', 'assets', 'videos'];
@@ -69,7 +70,7 @@ export const PressPage: React.FC = () => {
         title={L('媒体中心', '媒體中心', 'Press Center')}
         action={
           <div className="flex items-center gap-5">
-            <a href="/api/download/media-kit" className="editorial-link text-xs text-ink-secondary hover:text-ink">
+            <a href={asset('/downloads/HKAIFF-2027-Official-Media-Kit.txt')} download className="editorial-link text-xs text-ink-secondary hover:text-ink">
               <Download className="w-3.5 h-3.5 text-champagne" />
               {t(L('媒体素材包', '媒體素材包', 'Press Kit'))}
             </a>
@@ -114,9 +115,9 @@ export const PressPage: React.FC = () => {
       {tab === 'assets' && (
         <div className="grid md:grid-cols-3 gap-8">
           {[
-            { title: L('2027 主视觉海报 8K', '2027 主視覺海報 8K', '2027 Key Visual 8K'), meta: 'JPG · Press Cleared', href: '/images/gala-venue.jpg' },
-            { title: L('官方展映高清剧照', '官方展映高清劇照', 'Official Cinema Stills'), meta: '300 DPI · Royalty-Free', href: '/images/still-projectionist.jpg' },
-            { title: L('金帧奖海报与矢量标识', '金幀獎海報與矢量標識', 'GoldGen & Vector Mark'), meta: 'SVG · Editorial Use', href: '/images/poster-kowloon.svg' },
+            { title: L('2027 主视觉海报 8K', '2027 主視覺海報 8K', '2027 Key Visual 8K'), meta: 'JPG · Press Cleared', href: asset('/images/gala-venue.jpg') },
+            { title: L('官方展映高清剧照', '官方展映高清劇照', 'Official Cinema Stills'), meta: '300 DPI · Royalty-Free', href: asset('/images/still-projectionist.jpg') },
+            { title: L('金帧奖海报与矢量标识', '金幀獎海報與矢量標識', 'GoldGen & Vector Mark'), meta: 'SVG · Editorial Use', href: asset('/images/poster-kowloon.svg') },
           ].map((a, i) => (
             <div key={i} className="group space-y-4">
               <div className="aspect-video bg-[#0A0A0C] overflow-hidden">
@@ -140,9 +141,9 @@ export const PressPage: React.FC = () => {
         <div className="space-y-12">
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { t: L('2026 开幕盛典回顾', '2026 開幕盛典回顧', '2026 Opening Gala'), d: '04:32', img: '/images/gala-venue.jpg' },
-              { t: L('高峰论坛演讲集锦', '高峰論壇演講集錦', 'Summit Keynotes'), d: '12:18', img: '/images/still-projectionist.jpg' },
-              { t: L('金帧奖颁奖盛典直击', '金幀獎頒獎盛典直擊', 'GoldGen Gala Reel'), d: '08:45', img: '/images/gala-venue.jpg' },
+              { t: L('2026 开幕盛典回顾', '2026 開幕盛典回顧', '2026 Opening Gala'), d: '04:32', img: asset('/images/gala-venue.jpg') },
+              { t: L('高峰论坛演讲集锦', '高峰論壇演講集錦', 'Summit Keynotes'), d: '12:18', img: asset('/images/still-projectionist.jpg') },
+              { t: L('金帧奖颁奖盛典直击', '金幀獎頒獎盛典直擊', 'GoldGen Gala Reel'), d: '08:45', img: asset('/images/gala-venue.jpg') },
             ].map((v, i) => (
               <a key={i} href="https://lingya.qq.com" target="_blank" rel="noreferrer" className="group space-y-3">
                 <div className="relative aspect-video bg-[#0A0A0C] overflow-hidden">
